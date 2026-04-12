@@ -56,18 +56,19 @@
 ---
 
 ### GitHub Stats
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=basitrohan&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://img.shields.io/github/stars/basitrohan?style=for-the-badge&logo=github&color=00F7F7" />
+  <img src="https://img.shields.io/github/followers/basitrohan?style=for-the-badge&logo=github&color=00F7F7" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=basitrohan&theme=radical" alt="GitHub Streak" />
+  <img src="https://github-contributor-stats.vercel.app/api?username=basitrohan&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Contributor Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=basitrohan&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=basitrohan&theme=github_dark" alt="Profile Details" />
 </p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=basitrohan&theme=tokyonight&hide_border=false&border_radius=5" alt="GitHub Streak"/>
 </p>
 
