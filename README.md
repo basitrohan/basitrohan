@@ -57,10 +57,16 @@
 
 ### GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=basitrohan&show_icons=true&theme=tokyonight" alt="Basit's GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=basitrohan&layout=compact&theme=tokyonight" alt="Top Languages" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=basitrohan&show_icons=true&theme=radical" alt="GitHub Stats" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=basitrohan&theme=radical" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=basitrohan&layout=compact&theme=radical" alt="Top Languages" />
+</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=basitrohan&theme=tokyonight&hide_border=false&border_radius=5" alt="GitHub Streak"/>
 </p>
