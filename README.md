@@ -2,7 +2,7 @@
 
 <h2 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=800&color=00F7F7&center=true&vCenter=true&width=500&lines=Electrical+Electronics+Engineer;Data+Analyst;Developer;Tech+Enthusiast+%7C+Maker" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=800&color=00F7F7&center=true&vCenter=true&width=500&lines=Data Analyst; Electrical (Electronics) Engineer" alt="Typing SVG" />
   </a>
 </h2>
 
