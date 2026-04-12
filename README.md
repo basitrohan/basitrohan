@@ -58,20 +58,51 @@
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/basitrohan?style=for-the-badge&logo=github&color=00F7F7" />
-  <img src="https://img.shields.io/github/followers/basitrohan?style=for-the-badge&logo=github&color=00F7F7" />
+  <table border="0" cellspacing="0" cellpadding="10" style="border-collapse: collapse; background-color: transparent;">
+    <tr>
+      <td align="center" style="border: none;">
+        <strong style="color: #E97627; font-size: 24px;">49</strong><br>
+        <span style="color: #ffffff;">Total Contributions</span><br>
+        <span style="color: #888888; font-size: 12px;">Aug 26, 2025 - Present</span>
+      </td>
+      <td align="center" style="border: none;">
+        <strong style="color: #E97627; font-size: 24px;">1</strong><br>
+        <span style="color: #ffffff;">Current Streak</span><br>
+        <span style="color: #888888; font-size: 12px;">Apr 12, 2026</span>
+      </td>
+      <td align="center" style="border: none;">
+        <strong style="color: #E97627; font-size: 24px;">2</strong><br>
+        <span style="color: #ffffff;">Longest Streak</span><br>
+        <span style="color: #888888; font-size: 12px;">Oct 8-9, 2025</span>
+      </td>
+    </tr>
+  </table>
 </p>
 
 <p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=basitrohan&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Contributor Stats" />
+  <div style="width: 100%; max-width: 500px; margin: 0 auto;">
+    <div style="background-color: #2d2d2d; border-radius: 4px; height: 8px; width: 100%; margin: 5px 0;">
+      <div style="background-color: #E97627; width: 12%; height: 8px; border-radius: 4px;"></div>
+    </div>
+    <div style="display: flex; justify-content: space-between; font-size: 12px; color: #888888;">
+      <span>Contributions Progress</span>
+      <span>49 / ~400</span>
+    </div>
+  </div>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=basitrohan&theme=github_dark" alt="Profile Details" />
-</p>
-  <img src="https://streak-stats.demolab.com?user=basitrohan&theme=tokyonight&hide_border=false&border_radius=5" alt="GitHub Streak"/>
+  <div style="width: 100%; max-width: 500px; margin: 20px auto 0;">
+    <div style="background-color: #2d2d2d; border-radius: 4px; height: 8px; width: 100%; margin: 5px 0;">
+      <div style="background-color: #E97627; width: 50%; height: 8px; border-radius: 4px;"></div>
+    </div>
+    <div style="display: flex; justify-content: space-between; font-size: 12px; color: #888888;">
+      <span>Streak Activity</span>
+      <span>Current: 1 day</span>
+    </div>
+  </div>
 </p>
 
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=basitrohan" alt="Visitors" />
+  <span style="color: #888888; font-size: 12px;">📊 2 public repositories  |  ⭐ 0 stars  |  👥 0 followers</span>
 </p>
