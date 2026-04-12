@@ -58,5 +58,9 @@
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=basitrohan&show_icons=true&hide=stars,issues,prs&theme=default" />
+  <img src="https://github-readme-stats.vercel.app/api?username=basitrohan&show_icons=true&hide=stars,issues,prs,contribs&theme=default&card_width=495" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=basitrohan&theme=default&hide_border=true&card_width=495" />
 </p>
