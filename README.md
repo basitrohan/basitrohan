@@ -1,10 +1,6 @@
 <h1 align="center">Hi , I'm Basit Rohan</h1>
 
-<h2 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=800&color=00F7F7&center=true&vCenter=true&width=500&lines=Data Analyst; Electrical (Electronics) Engineer" alt="Typing SVG" />
-  </a>
-</h2>
+<h3 align="center">Data Analyst | Electrical Electronics Engineer</h3>
 
 ---
 
@@ -60,15 +56,14 @@
 
 ### GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" alt="Ali's GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight" alt="Top Languages" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=basitrohan&show_icons=true&theme=tokyonight" alt="Basit's GitHub stats" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=basitrohan&layout=compact&theme=tokyonight" alt="Top Languages" height="150"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=false&border_radius=5" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=basitrohan&theme=tokyonight&hide_border=false&border_radius=5" alt="GitHub Streak"/>
 </p>
 
-
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=yourusername" alt="Visitors" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=basitrohan" alt="Visitors" />
 </p>
