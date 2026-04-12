@@ -6,9 +6,9 @@
 
 ### About Me
 -  **Electrical Electronics Engineer & Data Analyst** passionate about Signal Processing, Control Systems, Digital System Design and Data Analysis   
--  Currently exploring **Predictive data analytics and IoT, FPGA development**  
+-  Currently exploring **Predictive data analytics and IoT, FPGA**  
 -  Skilled in bridging **hardware + software** through data-driven systems  
--  Ask me about **MATLAB, Python, PostgreSQL, Power BI, Arduino, and Raspberry Pi**
+-  Ask me about **MATLAB, Python, PostgreSQL, Power BI, Tableau, Arduino, and Raspberry Pi**
 
 ---
 
@@ -38,6 +38,7 @@
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
 </p>
 
 ---
